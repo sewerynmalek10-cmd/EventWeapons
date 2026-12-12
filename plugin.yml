@@ -1,0 +1,15 @@
+name: EventWeapons
+version: 1.0
+main: pl.eventweapons.EventWeapons
+api-version: "1.21"
+description: Eventowe bronie - miecz oslepiajacy, kusza z wybuchowymi strzalami, maczuga z fala ognia
+commands:
+  bron:
+    description: Daje eventowa bron
+    usage: /bron <miecz|kusza|maczuga> [gracz]
+    aliases: [eventbron]
+    permission: eventweapons.give
+permissions:
+  eventweapons.give:
+    description: Pozwala dawac eventowe bronie
+    default: op
